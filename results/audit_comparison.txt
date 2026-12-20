@@ -1,0 +1,42 @@
+Cedar & Steam Roasters — Performance & Accessibility Audit Report
+====================================================================
+Method: reproducible dist/ bundle measurements + static HTML/JSX/CSS checks.
+Note: Lighthouse CLI is not installed locally; no Lighthouse scores are claimed.
+
+Metric                                     Baseline
+----------------------------------------------------
+Total dist/ weight (KB)                     1695.57
+Initial entry JS raw (KB)                    148.09
+Initial entry JS gzip (KB)                    47.95
+Total JS raw (KB)                            148.09
+Total JS gzip (KB)                            47.95
+CSS raw (KB)                                   4.35
+CSS gzip (KB)                                  1.33
+Image dist/ total (KB)                      1542.53
+Image desktop transfer est. (KB)            1542.53
+Async JS chunks                                   0
+External blocking stylesheets                     1
+dist/ file count                                  7
+
+Static CLS / Accessibility / Contrast Checks
+------------------------------------------------------------------------
+<img> tags w/ meaningful alt                    0/2
+<img> tags w/ width + height                    0/2
+<img> tags w/ loading=lazy                      0/2
+<img> tags w/ srcSet                            0/2
+Semantic landmarks (4 max)                      0/4
+Form inputs w/ <label htmlFor>                  0/3
+Contrast pairs >= 4.5:1 (AA)                    1/6
+Min button tap target (px)                       28
+Has :focus-visible outline                    False
+Legacy bloat module present                    True
+Uses React.lazy + Suspense                    False
+
+WCAG 2.1 Contrast Ratios (from :root CSS tokens)
+------------------------------------------------------------------------
+  body_text_on_bg                14.26:1 (PASS)  [#2c241e on #faf7f2]
+  muted_on_surface                 2.8:1 (FAIL)  [#9e9a94 on #ffffff]
+  muted_on_bg                     2.62:1 (FAIL)  [#9e9a94 on #faf7f2]
+  nav_link_on_surface             2.96:1 (FAIL)  [#9b958e on #ffffff]
+  primary_btn_text_on_accent      2.54:1 (FAIL)  [#ffffff on #c79a6b]
+  footer_text_on_bg               2.77:1 (FAIL)  [#9c958d on #faf7f2]

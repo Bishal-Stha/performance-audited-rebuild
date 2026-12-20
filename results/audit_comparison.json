@@ -1,0 +1,94 @@
+{
+  "baseline": {
+    "dist": {
+      "dist_file_count": 7,
+      "total_dist_kb": 1695.57,
+      "html_kb": 0.6,
+      "js_file_count": 1,
+      "js_total_raw_kb": 148.09,
+      "js_total_gzip_kb": 47.95,
+      "js_initial_raw_kb": 148.09,
+      "js_initial_gzip_kb": 47.95,
+      "js_async_chunks": 0,
+      "js_async_raw_kb": 0.0,
+      "js_async_gzip_kb": 0.0,
+      "css_file_count": 1,
+      "css_raw_kb": 4.35,
+      "css_gzip_kb": 1.33,
+      "image_file_count": 4,
+      "image_total_kb": 1542.53,
+      "image_desktop_estimate_kb": 1542.53,
+      "image_formats": {
+        "png": 4
+      },
+      "external_blocking_stylesheets": 1,
+      "external_blocking_urls": [
+        "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;600;700&display=swap"
+      ]
+    },
+    "source": {
+      "img_tag_templates": 2,
+      "gallery_card_items": 3,
+      "img_tags_with_meaningful_alt": 0,
+      "img_tags_with_explicit_dims": 0,
+      "img_tags_with_lazy_loading": 0,
+      "img_tags_with_hero_fetchpriority": 0,
+      "img_tags_with_srcset": 0,
+      "semantic_landmarks": {
+        "header": false,
+        "nav": false,
+        "main": false,
+        "footer": false
+      },
+      "semantic_landmarks_present": 0,
+      "form_inputs_total": 3,
+      "form_inputs_with_matching_label": 0,
+      "uses_react_lazy": false,
+      "uses_suspense": false,
+      "legacy_bloat_module_present": true,
+      "has_focus_visible_css": false,
+      "suppresses_focus_outline_globally": true,
+      "min_button_tap_target_px": 28,
+      "contrast_pairs_passing_aa": 1,
+      "contrast_pairs_total": 6,
+      "contrast_details": {
+        "body_text_on_bg": {
+          "fg": "#2c241e",
+          "bg": "#faf7f2",
+          "ratio": 14.26,
+          "passes_wcag_aa_4_5": true
+        },
+        "muted_on_surface": {
+          "fg": "#9e9a94",
+          "bg": "#ffffff",
+          "ratio": 2.8,
+          "passes_wcag_aa_4_5": false
+        },
+        "muted_on_bg": {
+          "fg": "#9e9a94",
+          "bg": "#faf7f2",
+          "ratio": 2.62,
+          "passes_wcag_aa_4_5": false
+        },
+        "nav_link_on_surface": {
+          "fg": "#9b958e",
+          "bg": "#ffffff",
+          "ratio": 2.96,
+          "passes_wcag_aa_4_5": false
+        },
+        "primary_btn_text_on_accent": {
+          "fg": "#ffffff",
+          "bg": "#c79a6b",
+          "ratio": 2.54,
+          "passes_wcag_aa_4_5": false
+        },
+        "footer_text_on_bg": {
+          "fg": "#9c958d",
+          "bg": "#faf7f2",
+          "ratio": 2.77,
+          "passes_wcag_aa_4_5": false
+        }
+      }
+    }
+  }
+}
