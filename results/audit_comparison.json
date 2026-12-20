@@ -90,5 +90,106 @@
         }
       }
     }
+  },
+  "optimized": {
+    "dist": {
+      "dist_file_count": 12,
+      "total_dist_kb": 219.46,
+      "html_kb": 0.61,
+      "js_file_count": 2,
+      "js_total_raw_kb": 150.47,
+      "js_total_gzip_kb": 48.82,
+      "js_initial_raw_kb": 147.41,
+      "js_initial_gzip_kb": 47.53,
+      "js_async_chunks": 1,
+      "js_async_raw_kb": 3.06,
+      "js_async_gzip_kb": 1.29,
+      "css_file_count": 1,
+      "css_raw_kb": 5.33,
+      "css_gzip_kb": 1.58,
+      "image_file_count": 8,
+      "image_total_kb": 63.04,
+      "image_desktop_estimate_kb": 42.02,
+      "image_formats": {
+        "webp": 8
+      },
+      "external_blocking_stylesheets": 0,
+      "external_blocking_urls": []
+    },
+    "source": {
+      "img_tag_templates": 2,
+      "gallery_card_items": 3,
+      "img_tags_with_meaningful_alt": 2,
+      "img_tags_with_explicit_dims": 2,
+      "img_tags_with_lazy_loading": 1,
+      "img_tags_with_hero_fetchpriority": 1,
+      "img_tags_with_srcset": 2,
+      "semantic_landmarks": {
+        "header": true,
+        "nav": true,
+        "main": true,
+        "footer": true
+      },
+      "semantic_landmarks_present": 4,
+      "form_inputs_total": 3,
+      "form_inputs_with_matching_label": 3,
+      "uses_react_lazy": true,
+      "uses_suspense": true,
+      "legacy_bloat_module_present": false,
+      "has_focus_visible_css": true,
+      "suppresses_focus_outline_globally": false,
+      "min_button_tap_target_px": 44,
+      "contrast_pairs_passing_aa": 6,
+      "contrast_pairs_total": 6,
+      "contrast_details": {
+        "body_text_on_bg": {
+          "fg": "#261f19",
+          "bg": "#faf7f2",
+          "ratio": 15.2,
+          "passes_wcag_aa_4_5": true
+        },
+        "muted_on_surface": {
+          "fg": "#594e45",
+          "bg": "#ffffff",
+          "ratio": 8.08,
+          "passes_wcag_aa_4_5": true
+        },
+        "muted_on_bg": {
+          "fg": "#594e45",
+          "bg": "#faf7f2",
+          "ratio": 7.56,
+          "passes_wcag_aa_4_5": true
+        },
+        "nav_link_on_surface": {
+          "fg": "#4a4037",
+          "bg": "#ffffff",
+          "ratio": 10.1,
+          "passes_wcag_aa_4_5": true
+        },
+        "primary_btn_text_on_accent": {
+          "fg": "#ffffff",
+          "bg": "#7c4d25",
+          "ratio": 7.13,
+          "passes_wcag_aa_4_5": true
+        },
+        "footer_text_on_bg": {
+          "fg": "#594e45",
+          "bg": "#faf7f2",
+          "ratio": 7.56,
+          "passes_wcag_aa_4_5": true
+        }
+      }
+    }
+  },
+  "deltas_percent": {
+    "total_dist_kb": -87.1,
+    "js_initial_raw_kb": -0.5,
+    "js_initial_gzip_kb": -0.9,
+    "js_total_raw_kb": 1.6,
+    "js_total_gzip_kb": 1.8,
+    "css_raw_kb": 22.5,
+    "css_gzip_kb": 18.8,
+    "image_total_kb": -95.9,
+    "image_desktop_estimate_kb": -97.3
   }
 }

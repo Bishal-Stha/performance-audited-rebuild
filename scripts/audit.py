@@ -339,6 +339,8 @@ def format_report(data: dict[str, Any]) -> str:
          f"{opt['source']['img_tags_with_explicit_dims']}/{opt['source']['img_tag_templates']}" if opt else None),
         ("<img> tags w/ loading=lazy", f"{base['source']['img_tags_with_lazy_loading']}/{base['source']['img_tag_templates']}",
          f"{opt['source']['img_tags_with_lazy_loading']}/{opt['source']['img_tag_templates']}" if opt else None),
+        ("<img> tags w/ fetchPriority=high", f"{base['source']['img_tags_with_hero_fetchpriority']}/{base['source']['img_tag_templates']}",
+         f"{opt['source']['img_tags_with_hero_fetchpriority']}/{opt['source']['img_tag_templates']}" if opt else None),
         ("<img> tags w/ srcSet", f"{base['source']['img_tags_with_srcset']}/{base['source']['img_tag_templates']}",
          f"{opt['source']['img_tags_with_srcset']}/{opt['source']['img_tag_templates']}" if opt else None),
         ("Semantic landmarks (4 max)", f"{base['source']['semantic_landmarks_present']}/4",

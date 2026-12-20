@@ -1,0 +1,57 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 12
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Enforce sole README.md rule
+        run: |
+          if git ls-files '*.md' '**/*.md' | grep -vx 'README.md'; then
+            echo "Error: Only root README.md is allowed as a Markdown file."
+            exit 1
+          fi
+
+      - name: Install and build baseline
+        working-directory: baseline
+        run: |
+          pnpm install --frozen-lockfile
+          pnpm build
+
+      - name: Install and build optimized
+        working-directory: optimized
+        run: |
+          pnpm install --frozen-lockfile
+          pnpm build
+
+      - name: Run audit comparison script
+        run: python scripts/audit.py --skip-build
+
+      - name: Verify audit outputs exist
+        run: |
+          test -s results/audit_comparison.json
+          test -s results/audit_comparison.txt
+          cat results/audit_comparison.txt
