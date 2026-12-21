@@ -1,5 +1,7 @@
 # Performance-Audited Rebuild
 
+Live demo: https://optimized-liard.vercel.app
+
 A before/after performance and accessibility case study built on a self-authored sample local-business landing page (**Cedar & Steam Roasters** — fictional sample brand; all images are generated locally with Pillow so rights are clean).
 
 Both apps keep the same content, sections, and visual layout:
